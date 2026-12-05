@@ -1,2 +1,2 @@
 Hello, TaskFlow!
-Welcom to the team.
+Welcome to the team.
